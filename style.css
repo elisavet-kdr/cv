@@ -1,0 +1,115 @@
+/* Βασικές Ρυθμίσεις */
+:root {
+    --primary-color: #2c3e50;    /* Σκούρο μπλε για επαγγελματικό ύφος */
+    --accent-color: #3498db;     /* Γαλάζιο για έμφαση */
+    --bg-color: #f4f7f6;        /* Απαλό γκρι φόντο */
+    --text-color: #333;          /* Σχεδόν μαύρο για ξεκούραστο διάβασμα */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Το "χαρτί" του βιογραφικού */
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Κεφαλίδα */
+header {
+    text-align: center;
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    color: var(--accent-color);
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+/* Ενότητες */
+h2 {
+    color: var(--primary-color);
+    border-left: 6px solid var(--accent-color);
+    padding-left: 15px;
+    margin-top: 40px;
+    font-size: 1.5em;
+    text-transform: uppercase;
+}
+
+/* Κάρτες Πληροφοριών (Projects, Εμπειρία) */
+.card {
+    background: #fdfdfd;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-color: var(--accent-color);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.date {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+/* Tags για Skills & Γλώσσες */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.tag {
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+/* Responsive για κινητά */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+}
